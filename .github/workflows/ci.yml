@@ -187,3 +187,20 @@ jobs:
       - name: Run npm audit
         run: npm audit --audit-level=high
         continue-on-error: true
+
+  docker:
+    name: Build Docker image
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Build image
+        run: docker build -t finanzas-api:ci .
+
+      - name: Smoke test runtime and native modules
+        run: |
+          docker run --rm --entrypoint node finanzas-api:ci --version
+          docker run --rm --entrypoint node finanzas-api:ci \
+            -e "import('bcrypt').then(() => console.log('bcrypt ok'))"
