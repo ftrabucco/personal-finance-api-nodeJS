@@ -4,13 +4,21 @@ import logger from '../utils/logger.js';
 // Configuración para PostgreSQL
 const isProduction = process.env.NODE_ENV === 'production';
 
+// En producción la password es obligatoria: no se cae a un valor por defecto conocido.
+// (config/environment.js ya lo valida al arrancar la app; esto cubre scripts que
+// importen este módulo sin pasar por la config.)
+const dbPassword = process.env.DB_PASSWORD || (isProduction ? undefined : 'postgres123');
+if (isProduction && !dbPassword) {
+  throw new Error('DB_PASSWORD es requerida en producción');
+}
+
 const sequelize = new Sequelize({
   dialect: 'postgres',
   host: process.env.DB_HOST || 'localhost',
   port: process.env.DB_PORT || 5432,
   database: process.env.DB_NAME || 'finanzas_personal',
   username: process.env.DB_USER || 'postgres',
-  password: process.env.DB_PASSWORD || 'postgres123',
+  password: dbPassword,
   schema: 'finanzas',
   logging: process.env.NODE_ENV === 'development' ? console.log : false,
   timezone: '-03:00', // Asegura que las fechas se manejen en la zona horaria de Argentina
