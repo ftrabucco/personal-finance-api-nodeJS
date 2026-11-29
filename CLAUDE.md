@@ -100,7 +100,7 @@ DI benefits:
 - Test setup script handles Docker + seeding
 
 ### Environment Requirements
-- Node.js 18+
+- Node.js 24+ (LTS)
 - Docker Desktop
 - Environment variables: DB_HOST, DB_PORT, DB_NAME, DB_USER, DB_PASSWORD
 

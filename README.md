@@ -41,7 +41,7 @@ Quick links:
 
 ## 📋 Prerequisites
 
-- **Node.js** 18+
+- **Node.js** 24+ (LTS)
 - **Docker Desktop** for macOS/Windows
 - **npm** or **yarn**
 

@@ -157,7 +157,7 @@ tests/
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Node.js 18+
+- Node.js 24+ (LTS)
 - Docker Desktop
 - PostgreSQL 15 (via Docker)
 
