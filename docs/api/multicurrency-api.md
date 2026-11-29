@@ -601,4 +601,4 @@ Solution: Verify current exchange rate with GET /api/tipo-cambio/actual
 - [Business Rules](../architecture/business-rules.md)
 - [API Endpoints](./endpoints.md)
 - [OpenAPI Specification](./swagger.yaml)
-- [Database Schema](../architecture/database-schema.md)
+- [Multi-Currency Fields Summary](../architecture/multi-currency-fields-summary.md)

@@ -4,7 +4,7 @@ Ideas y funcionalidades futuras, todavía sin priorizar ni diseñar en detalle. 
 
 ## Finanzas de pareja y gastos compartidos
 
-- **Origen**: 2026-10-06, a partir del análisis de gastos reales de un usuario.
+- **Origen**: 2026-10-06, a partir del uso real de la app.
 - **Estado**: idea, sin diseño.
 
 **Problema**
