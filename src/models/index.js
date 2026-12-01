@@ -21,13 +21,19 @@ import { definePreferenciasUsuario } from './PreferenciasUsuario.model.js';
 // Configuración para PostgreSQL
 const isProduction = process.env.NODE_ENV === 'production';
 
+// En producción la password es obligatoria: no se cae a un valor por defecto conocido.
+const dbPassword = process.env.DB_PASSWORD || (isProduction ? undefined : 'postgres123');
+if (isProduction && !dbPassword) {
+  throw new Error('DB_PASSWORD es requerida en producción');
+}
+
 const sequelize = new Sequelize({
   dialect: 'postgres',
   host: process.env.DB_HOST || 'localhost',
   port: process.env.DB_PORT || 5432,
   database: process.env.DB_NAME || 'finanzas_personal',
   username: process.env.DB_USER || 'postgres',
-  password: process.env.DB_PASSWORD || 'postgres123',
+  password: dbPassword,
   schema: 'finanzas',
   logging: process.env.NODE_ENV === 'development' ? console.log : false,
   dialectOptions: {
