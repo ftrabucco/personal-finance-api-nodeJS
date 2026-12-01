@@ -4,11 +4,13 @@ This directory contains comprehensive documentation about the application's arch
 
 ## 📁 Contents
 
-- **[Strategy Pattern](./strategy-pattern.md)** - Expense generation strategies
-- **[Service Layer](./service-layer.md)** - BaseService and domain services
-- **[Database Design](./database-design.md)** - Schema, relationships, and migrations
 - **[Business Rules](./business-rules.md)** - Complete business logic documentation
-- **[MCP Integration](./mcp-integration.md)** - Model Context Protocol setup and usage
+- **[Multi-Currency Standard](./multi-currency-standard.md)** - USD/ARS pattern and exchange-rate snapshots
+- **[Multi-Currency Fields Summary](./multi-currency-fields-summary.md)** - Multi-currency fields per entity
+- **[Known Issues](./known-issues.md)** - Open and resolved problems
+- **[MCP Integration](../testing/mcp-integration.md)** - Model Context Protocol setup and usage
+
+Strategy Pattern, Service Layer and the key design decisions are summarized in the sections below.
 
 ## 🏗️ Current Architecture
 
