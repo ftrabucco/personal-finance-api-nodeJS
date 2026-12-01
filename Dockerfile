@@ -5,7 +5,7 @@
 # ============================================
 # STAGE 1: Dependencies
 # ============================================
-FROM node:18-alpine AS dependencies
+FROM node:24-alpine AS dependencies
 
 # Metadata
 LABEL maintainer="trabucco.francisco@gmail.com"
@@ -31,7 +31,7 @@ RUN npm ci --only=production --ignore-scripts && \
 # ============================================
 # STAGE 2: Production
 # ============================================
-FROM node:18-alpine AS production
+FROM node:24-alpine AS production
 
 # Metadata
 LABEL maintainer="trabucco.francisco@gmail.com"
