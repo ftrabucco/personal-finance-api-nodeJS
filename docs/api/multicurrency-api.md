@@ -417,7 +417,7 @@ CREATE INDEX idx_tipos_cambio_activo ON finanzas.tipos_cambio(activo);
 ## External APIs
 
 ### DolarAPI (Primary)
-**URL:** https://dolarapi.com/v1/dolares/oficial
+**URL:** https://dolarapi.com/v1/dolares/blue
 **Rate Limit:** Unlimited (free tier)
 **Response Format:**
 ```json

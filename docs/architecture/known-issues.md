@@ -63,7 +63,7 @@ Un ingreso recurrente en USD (por ejemplo, un sueldo) mostraba siempre el mismo 
 
 **Límites conocidos**
 
-- Se sigue usando el dólar oficial de venta (igual que el resto de los generadores). No se contempló MEP/blue.
+- Se sigue usando el dólar blue de venta (igual que el resto de los generadores). No se contempló oficial/MEP.
 - `/proyeccion` solo considera gastos.
 - El catch-up de meses atrasados solo aplica a la frecuencia mensual; las demás generan únicamente la ocurrencia vigente.
 

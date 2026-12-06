@@ -233,7 +233,7 @@ src/
 - **Automatic Conversion**: Backend calculates conversions automatically
 - **Historical Snapshots**: Exchange rate used is stored with each transaction
 - **Daily Updates**: Scheduler fetches latest rates at 00:00 from:
-  - DolarAPI.com (primary source - Dólar oficial)
+  - DolarAPI.com (primary source - Dólar blue)
   - BCRA (fallback source)
 - **Flexible Input**: Users can create expenses in either ARS or USD
 - **Integrity**: Historical exchange rates remain unchanged (snapshot approach)
