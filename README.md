@@ -281,7 +281,7 @@ npm run test:watch
 # Run tests with coverage
 npm run test:coverage
 
-# Current status: 124/129 tests passing (96%)
+# Current status: see the latest run of the CI workflow (GitHub Actions)
 ```
 
 ## 🚀 Deployment

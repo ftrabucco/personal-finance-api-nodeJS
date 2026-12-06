@@ -14,7 +14,7 @@ Esta guía te ayudará a desplegar la aplicación en producción de forma segura
 **RESUELTO**: Corregidos imports de TipoCambio y rate limiting en tests
 - Agregado `TipoCambio` a los mocks de tests
 - Rate limiting deshabilitado en modo test
-- **Resultado**: 124 de 129 tests pasando (96% success rate)
+- **Resultado**: la mayoría de los tests pasando en ese momento (el estado vigente está en el CI)
 
 ---
 
@@ -189,8 +189,7 @@ npm ci
 # Ejecutar tests antes de deployment
 npm test
 
-# Verificar que al menos el 95% de tests pasen
-# Actualmente: 124/129 tests pasan (96%)
+# Verificar que el CI esté en verde (GitHub Actions) antes de desplegar
 ```
 
 ---
@@ -439,13 +438,9 @@ RATE_LIMIT_MAX_REQUESTS=200    # Aumentar límite
 
 ## 📝 NOTAS FINALES
 
-### Tests Conocidos con Fallos Menores
+### Estado de los tests
 
-Actualmente hay 5 tests fallando de 129 (96% pass rate):
-- 2 tests de error handling en AuthController
-- 3 tests de integración relacionados con logout
-
-**Impacto**: Bajo - Son tests de edge cases. La funcionalidad principal está probada y funcional.
+El estado vigente lo da el CI (GitHub Actions). Esta sección listaba 5 tests fallando (de 129) a octubre de 2025; ya no aplica. Los tests unitarios corren sin base de datos con `npx jest tests/unit`; los de integración necesitan PostgreSQL (el CI levanta uno).
 
 ### Features Implementados
 

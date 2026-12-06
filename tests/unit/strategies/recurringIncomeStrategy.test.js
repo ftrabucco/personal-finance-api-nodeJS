@@ -28,7 +28,7 @@ function makeIngresoRecurrente(overrides = {}) {
   return {
     id: 7,
     descripcion: 'Sueldo',
-    monto: 3100,
+    monto: 1000,
     moneda_origen: 'USD',
     fuente_ingreso_id: 1,
     usuario_id: 1,
@@ -58,21 +58,21 @@ describe('RecurringIncomeStrategy', () => {
       const historicalRate = { valor_venta_usd_ars: '1390.00', fecha: '2026-03-10' };
       mockGetRateForDate.mockResolvedValue(historicalRate);
       mockCalculateBothCurrencies.mockResolvedValue({
-        monto_ars: 4309000,
-        monto_usd: 3100,
+        monto_ars: 1390000,
+        monto_usd: 1000,
         tipo_cambio_usado: 1390,
       });
 
       const row = await strategy.generateWithDate(income, '2026-03-10', null);
 
       expect(mockGetRateForDate).toHaveBeenCalledWith('2026-03-10');
-      expect(mockCalculateBothCurrencies).toHaveBeenCalledWith(3100, 'USD', historicalRate);
+      expect(mockCalculateBothCurrencies).toHaveBeenCalledWith(1000, 'USD', historicalRate);
       expect(mockIngresoUnico.create).toHaveBeenCalledWith(
         expect.objectContaining({
           ingreso_recurrente_id: 7,
           fecha: '2026-03-10',
-          monto_ars: 4309000,
-          monto_usd: 3100,
+          monto_ars: 1390000,
+          monto_usd: 1000,
           tipo_cambio_usado: 1390,
         }),
         expect.anything(),
