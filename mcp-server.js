@@ -1679,7 +1679,7 @@ assert all(item.fecha >= "2025-10-01" for item in response.data.datos)
 ## APIs Externas Integradas
 
 ### DolarAPI (Principal)
-**URL:** https://dolarapi.com/v1/dolares/oficial
+**URL:** https://dolarapi.com/v1/dolares/blue
 **Rate Limit:** Sin límite (gratis)
 **Response:**
 \`\`\`json

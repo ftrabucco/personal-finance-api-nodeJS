@@ -628,7 +628,7 @@ GET /api/tipo-cambio/fecha/2024-01-20
 **⚠️ Nota:** El scheduler ejecuta esto automáticamente a las 00:00 diariamente. Este endpoint es para actualizaciones manuales.
 
 **Fuentes consultadas (en orden):**
-1. **DolarAPI.com** (primaria) - Dólar oficial
+1. **DolarAPI.com** (primaria) - Dólar blue
 2. **BCRA** (fallback) - Si falla DolarAPI
 
 **Parámetros:** Ninguno
